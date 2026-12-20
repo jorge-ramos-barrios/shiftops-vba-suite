@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="360" viewBox="0 0 680 360">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff5b00"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="btnPrim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="680" height="360" rx="14" fill="#181a20" stroke="#2d313d" stroke-width="2"/>
+  <rect x="0" y="0" width="680" height="4" rx="2" fill="url(#accent)"/>
+  <text x="28" y="38" fill="#f8fafc" font-family="Segoe UI, Arial" font-size="18" font-weight="700">ShiftOps VBA Suite</text>
+  <text x="28" y="58" fill="#94a3b8" font-family="Segoe UI, Arial" font-size="12">Panel Compacto — Respaldos por perfil y utilidades (GDI+ Dark UI)</text>
+  <line x1="28" y1="70" x2="652" y2="70" stroke="#2e3340" stroke-width="1"/>
+  <text x="28" y="94" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11" font-weight="600">RUTAS LOCALES DE RESPALDO</text>
+  <rect x="28" y="104" width="380" height="30" rx="6" fill="#232732" stroke="#3b4254"/>
+  <text x="40" y="123" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11">Perfil 1  |  C:\ShiftOps_Demo\Backups\Perfil_1</text>
+  <rect x="28" y="144" width="380" height="30" rx="6" fill="#232732" stroke="#3b4254"/>
+  <text x="40" y="163" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11">Perfil 2  |  C:\ShiftOps_Demo\Backups\Perfil_2</text>
+  <rect x="28" y="184" width="380" height="30" rx="6" fill="#232732" stroke="#3b4254"/>
+  <text x="40" y="203" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11">Perfil 3  |  C:\ShiftOps_Demo\Backups\Perfil_3</text>
+  <rect x="28" y="224" width="380" height="30" rx="6" fill="#232732" stroke="#3b4254"/>
+  <text x="40" y="243" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">Perfil 4  |  Habilitable vía Modo Extendido</text>
+
+  <text x="432" y="94" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11" font-weight="600">ACCIONES RÁPIDAS</text>
+  <rect x="432" y="104" width="220" height="32" rx="7" fill="url(#btnPrim)"/>
+  <text x="542" y="124" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial" font-size="12" font-weight="600">GUARDAR CAMBIOS</text>
+  <rect x="432" y="146" width="220" height="30" rx="7" fill="#272c38" stroke="#3f4759"/>
+  <text x="542" y="165" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial" font-size="11">DIAGNÓSTICO RÁPIDO</text>
+  <rect x="432" y="186" width="220" height="30" rx="7" fill="#272c38" stroke="#3f4759"/>
+  <text x="542" y="205" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial" font-size="11">REPARAR ENTORNO</text>
+  <rect x="432" y="226" width="220" height="30" rx="7" fill="#14532d" stroke="#22c55e"/>
+  <text x="542" y="245" text-anchor="middle" fill="#dcfce7" font-family="Segoe UI, Arial" font-size="11" font-weight="600">IMÁGENES SIGUEN FILA: SÍ</text>
+
+  <line x1="28" y1="278" x2="652" y2="278" stroke="#2e3340" stroke-width="1"/>
+  <rect x="28" y="294" width="180" height="34" rx="7" fill="#272c38" stroke="#4f46e5"/>
+  <text x="118" y="315" text-anchor="middle" fill="#c7d2fe" font-family="Segoe UI, Arial" font-size="12" font-weight="600">Modo Admin (Hash+Salt)</text>
+  <rect x="512" y="294" width="140" height="34" rx="7" fill="#272c38" stroke="#3f4759"/>
+  <text x="582" y="315" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial" font-size="12">CERRAR</text>
+</svg>

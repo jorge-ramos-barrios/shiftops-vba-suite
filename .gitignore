@@ -1,0 +1,15 @@
+# Production workbooks and temp locks
+*.xlsm
+*.xlsx
+*.xlsb
+~$*
+
+# Allowed technical demo workbook only
+!examples/ShiftOps_Demo_Funcional.xlsx
+
+# Backups, logs, and scratch files
+*.zip
+*.pdf
+*.txt
+*.log
+*.tmp

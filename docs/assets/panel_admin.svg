@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="340" viewBox="0 0 680 340">
+  <defs>
+    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff5b00"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="680" height="340" rx="14" fill="#181a20" stroke="#2d313d" stroke-width="2"/>
+  <rect x="0" y="0" width="680" height="4" rx="2" fill="url(#accent2)"/>
+  <text x="28" y="34" fill="#f8fafc" font-family="Segoe UI, Arial" font-size="16" font-weight="700">Modo Admin Expandido — Pestaña 2: Perfiles &amp; Condición Extra</text>
+
+  <rect x="28" y="50" width="196" height="28" rx="6" fill="#272c38" stroke="#3f4759"/>
+  <text x="126" y="68" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial" font-size="11">1. AJUSTES</text>
+  <rect x="242" y="50" width="196" height="28" rx="6" fill="#4f46e5"/>
+  <text x="340" y="68" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial" font-size="11" font-weight="700">2. PERFILES</text>
+  <rect x="456" y="50" width="196" height="28" rx="6" fill="#272c38" stroke="#3f4759"/>
+  <text x="554" y="68" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial" font-size="11">3. AUDITORÍA</text>
+
+  <text x="28" y="104" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11" font-weight="600">CICLOS Y PERFILES (CONDICIÓN EXTRA UNIFICADA)</text>
+  <rect x="28" y="116" width="186" height="32" rx="7" fill="#14532d" stroke="#22c55e"/>
+  <text x="121" y="136" text-anchor="middle" fill="#dcfce7" font-family="Segoe UI, Arial" font-size="11" font-weight="600">MODO EXTENDIDO: SÍ</text>
+  <rect x="226" y="116" width="186" height="32" rx="7" fill="#14532d" stroke="#22c55e"/>
+  <text x="319" y="136" text-anchor="middle" fill="#dcfce7" font-family="Segoe UI, Arial" font-size="11" font-weight="600">PLANTILLA: VISIBLE</text>
+
+  <rect x="28" y="160" width="384" height="32" rx="7" fill="#272c38" stroke="#4f46e5"/>
+  <text x="220" y="180" text-anchor="middle" fill="#e0e7ff" font-family="Segoe UI, Arial" font-size="11" font-weight="600">FORZAR CICLO: AUTO / CICLO A / CICLO B</text>
+  <rect x="28" y="204" width="384" height="32" rx="7" fill="#272c38" stroke="#3f4759"/>
+  <text x="220" y="224" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial" font-size="11">PERFIL ACTIVO: AUTO / PERFIL 1..4</text>
+  <rect x="28" y="248" width="384" height="32" rx="7" fill="#272c38" stroke="#3f4759"/>
+  <text x="220" y="268" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial" font-size="11">CLAVE RUTAS: DEMO_ROUTES_KEY (XML XOR)</text>
+
+  <text x="436" y="104" fill="#cbd5e1" font-family="Segoe UI, Arial" font-size="11" font-weight="600">PERFILES Y SEGURIDAD</text>
+  <rect x="436" y="116" width="216" height="32" rx="7" fill="#272c38" stroke="#3f4759"/>
+  <text x="544" y="136" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial" font-size="11">EXPORTAR PERFIL UTF-8</text>
+  <rect x="436" y="160" width="216" height="32" rx="7" fill="#272c38" stroke="#3f4759"/>
+  <text x="544" y="180" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial" font-size="11">IMPORTAR PERFIL UTF-8</text>
+  <rect x="436" y="204" width="216" height="32" rx="7" fill="#272c38" stroke="#3f4759"/>
+  <text x="544" y="224" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial" font-size="11">PROBAR RUTAS / PERMISOS</text>
+  <rect x="436" y="248" width="216" height="32" rx="7" fill="#272c38" stroke="#3f4759"/>
+  <text x="544" y="268" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial" font-size="11">CAMBIAR CONTRASEÑA ADMIN</text>
+
+  <text x="28" y="314" fill="#64748b" font-family="Segoe UI, Arial" font-size="10">Todos los UserForms generan sus controles en tiempo de ejecución (.frx sin controles incrustados).</text>
+</svg>
