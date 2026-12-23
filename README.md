@@ -2,7 +2,7 @@
 
 Suite modular desarrollada en **Excel VBA** con motor gráfico **GDI+ en tema oscuro**, formularios construidos **100% por código** (sin controles incrustados en `.frx`), persistencia híbrida local/nube y panel de administración con auditoría integrada.
 
-> **Nota de portafolio:** Repositorio completamente sanitizado y agnóstico a industria. No contiene libros productivos, datos internos, horarios ni estructura de personal. El archivo `examples/ShiftOps_Demo_Funcional.xlsx` expone únicamente la geometría técnica y el mapa de funciones del código.
+> **Nota de portafolio:** Repositorio completamente sanitizado y agnóstico a industria. No contiene libros productivos, datos internos, horarios ni estructura de personal. El archivo `examples/ShiftOps_Demo_Funcional.xlsx` expone únicamente la geometría técnica y el mapa de funciones del código. *(Arquitectura y lógica operativa de desarrollo propio, con apoyo de IA para depuración, refactorización y renderizado UI con GDI+).*
 
 ## Arquitectura Visual
 
